@@ -2,7 +2,9 @@
 
 ## Descrição do Projeto
 
-Este projeto consiste em um **assistente de horários** que, a partir da grade de aulas de um estudante, monta uma rotina semanal equilibrada entre **sono, aulas, estudo e lazer**. A rotina é obtida por um *Algoritmo Genético* (AG) binário.
+Este documento apresenta o Trabalho Final da disciplina de Tópicos Especiais em Inteligência Artificial: Computação Evolutiva e Metaheurísticas, feito por Miguel Fellipe de Souza Teixeira, desenvolvido como parte do curso de Engenharia de Computação do Instituto Federal de Minas Gerais de Bambuí (IFMG-Bambuí).
+
+O sistema desenvolvido é um assistente de horários que, a partir de uma grade de aulas de um estudante, monta uma rotina semanal equilibrada entre sono, aulas, estudo e lazer. Para isso, utiliza um Algoritmo Genético (AG) binário.
 
 ## Demonstração
 
