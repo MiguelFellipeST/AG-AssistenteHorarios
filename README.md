@@ -1,5 +1,11 @@
 # Assistente de Horários - Trabalho Final - Tópicos Especiais em Inteligência Artificial: Computação Evolutiva e Metaheurísticas
 
+> 🇺🇸 **English summary**
+>
+> **Schedule Assistant** uses a binary genetic algorithm to turn a student's class timetable into a balanced weekly routine of sleep, study and free time, built for the Evolutionary Computation and Metaheuristics course. It uses a 336-bit chromosome, tournament selection, one-point crossover, bit-flip mutation and elitism. Over 30 runs, the GA reached a median penalty of 30.4, against 243.0 for random search.
+>
+> **Tech:** Python · Matplotlib
+
 ## Descrição do Projeto
 
 Este documento apresenta o Trabalho Final da disciplina de Tópicos Especiais em Inteligência Artificial: Computação Evolutiva e Metaheurísticas, feito por Miguel Fellipe de Souza Teixeira, desenvolvido como parte do curso de Engenharia de Computação do Instituto Federal de Minas Gerais de Bambuí (IFMG-Bambuí).
